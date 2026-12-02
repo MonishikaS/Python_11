@@ -92,11 +92,50 @@ A = | 2  4 |       B = | 1  3 |
 ```
 
 Find A + B.
+## Section C – Subtraction of Matrices
 
-## Q6. Matrix Subtraction
-
-Given:
+### Q6. Subtract matrix B from matrix A.
 
 ```text
 A = | 9  8 |       B = | 3  2 |
-    | 7 
+    | 7  6 |           | 1  4 |
+```
+
+Find A - B.
+
+### Q7. Find A - B.
+
+```text
+A = | 15  25 |       B = |  5  10 |
+    | 35  45 |           | 15  20 |
+```
+
+### Q8. Find the matrix X if A - B = X.
+
+```text
+A = | 20  30 |       B = |  8  12 |
+    | 40  50 |           | 18  22 |
+```
+
+---
+
+## Section D – Transpose of Matrices
+
+### Q9. Find the transpose of the following matrix.
+
+```text
+A = | 1  2  3 |
+    | 4  5  6 |
+```
+
+Find Aᵀ.
+
+### Q10. Find the transpose of the following matrix.
+
+```text
+B = | 2  4 |
+    | 6  8 |
+    | 1  3 |
+```
+
+Find Bᵀ.
